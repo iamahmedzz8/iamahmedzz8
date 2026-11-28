@@ -186,7 +186,7 @@
 - 🚀 Deployed on **Cloudflare Workers**
 - 📱 Designed a complete mobile app UI (22 screens) for the brand
 
-🛍️ [Visit the Store](https://gorilla.iamahmedzz8.workers.dev/gorilla-shop) · 📸 [Instagram @gorilla0204](https://instagram.com/gorilla0204)
+🛍️ [Visit the Store](https://gorilla.iamahmedzz8.workers.dev/gorilla-shop) · 📸 [Instagram @gorillax.ath](https://instagram.com/gorillax.ath)
 
 ---
 
