@@ -16,19 +16,20 @@
 ## 🟢 Open to Work — Flutter Developer
 
 > 📍 Egypt | 🌐 Remote | 🏢 On-site | 🕐 Part-time | 💼 Full-time | 🤝 Freelance
+>
 > 📬 **iamahmedzz8@gmail.com**
 
 ---
 
 ## 🚀 About Me
 
-> 🎓 **Computer Engineering Student** — 4th year @ Misr Higher Institute for Engineering and Technology
-> 📱 **Flutter Developer** building mobile apps with clean, scalable architecture
-> ⏱️ **1.5+ years** of hands-on Flutter experience across internships and part-time work
-> 🎨 **UI/UX Designer** — I design my apps in Figma before writing a single line of code
-> 🔌 **Full-stack integration** — REST APIs, Firebase, and everything that connects the UI to real data
-> 🦍 **Founder of GORILLA** — an Egyptian gym apparel brand
-> 🏗️ Strong in **MVVM, Cubit/BLoC, and feature-based architecture**
+> - 🎓 **Computer Engineering Student** — 4th year @ Misr Higher Institute for Engineering and Technology
+> - 📱 **Flutter Developer** building mobile apps with clean, scalable architecture
+> - ⏱️ **1.5+ years** of hands-on Flutter experience across internships and part-time work
+> - 🎨 **UI/UX Designer** — I design my apps in Figma before writing a single line of code
+> - 🔌 **Full-stack integration** — REST APIs, Firebase, and everything that connects the UI to real data
+> - 🦍 **Founder of GORILLA** — an Egyptian gym apparel brand
+> - 🏗️ Strong in **MVVM, Cubit/BLoC, and feature-based architecture**
 
 ---
 
