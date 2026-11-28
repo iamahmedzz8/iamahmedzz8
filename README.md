@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/bannar.jpeg" alt="Ahmed Islam — Flutter Mobile Developer" width="100%"/>
+<img src="./assets/banner.png" alt="Ahmed Islam — Flutter Mobile Developer" width="100%"/>
 
 # Hi 👋, I'm Ahmed Islam Mahfouz
 
